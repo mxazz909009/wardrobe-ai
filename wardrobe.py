@@ -192,4 +192,3 @@ elif page == "Favorites":
 
     else:
         st.info("You haven't saved any outfits yet!")
-```
